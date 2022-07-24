@@ -1,6 +1,11 @@
  
 **Books for CSE1016-Deep-Learning Principles and Practices Course**
 
+
+[Neuralnets_soft-computing-ebook.pdf](https://github.com/bharadwajakumar/CSE1016-Deep-Learning/files/9175558/Neuralnets_soft-computing-ebook.pdf)
+
+
+
 [Deep Learning Illustrated A Visual, Interactive Guide to Artificial Intelligence .pdf](https://github.com/bharadwajakumar/CSE1016-Deep-Learning/files/9133625/Deep.Learning.Illustrated.A.Visual.Interactive.Guide.to.Artificial.Intelligence.pdf)
 
 
