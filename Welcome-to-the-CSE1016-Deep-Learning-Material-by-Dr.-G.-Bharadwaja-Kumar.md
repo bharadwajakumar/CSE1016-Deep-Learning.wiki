@@ -21,6 +21,9 @@ Important Links and Material
 
 
 
+[introduction-to-deep-learning_1.pdf](https://github.com/bharadwajakumar/CSE1016-Deep-Learning/files/9357115/introduction-to-deep-learning_1.pdf)
+
+
 https://ruder.io/optimizing-gradient-descent/
 
 https://www.analyticsvidhya.com/blog/2021/10/a-comprehensive-guide-on-deep-learning-optimizers/
