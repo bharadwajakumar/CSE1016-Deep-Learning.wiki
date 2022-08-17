@@ -17,4 +17,10 @@
 [Deep Learning ( PDFDrive ).pdf](https://github.com/bharadwajakumar/CSE1016-Deep-Learning/files/9156297/Deep.Learning.PDFDrive.pdf)
 
 
+Important Links and Material
 
+
+
+https://ruder.io/optimizing-gradient-descent/
+
+https://www.analyticsvidhya.com/blog/2021/10/a-comprehensive-guide-on-deep-learning-optimizers/
