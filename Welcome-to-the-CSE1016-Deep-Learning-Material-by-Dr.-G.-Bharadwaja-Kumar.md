@@ -27,3 +27,13 @@ Important Links and Material
 https://ruder.io/optimizing-gradient-descent/
 
 https://www.analyticsvidhya.com/blog/2021/10/a-comprehensive-guide-on-deep-learning-optimizers/
+
+
+https://iq.opengenus.org/data-augmentation/
+
+https://builtin.com/machine-learning/common-loss-functions
+
+https://towardsdatascience.com/common-loss-functions-in-machine-learning-46af0ffc4d23
+
+
+https://machinelearningmastery.com/how-to-choose-loss-functions-when-training-deep-learning-neural-networks/
