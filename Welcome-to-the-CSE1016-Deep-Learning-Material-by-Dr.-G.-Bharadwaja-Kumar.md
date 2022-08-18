@@ -35,5 +35,6 @@ https://builtin.com/machine-learning/common-loss-functions
 
 https://towardsdatascience.com/common-loss-functions-in-machine-learning-46af0ffc4d23
 
+https://gombru.github.io/2018/05/23/cross_entropy_loss/
 
 https://machinelearningmastery.com/how-to-choose-loss-functions-when-training-deep-learning-neural-networks/
