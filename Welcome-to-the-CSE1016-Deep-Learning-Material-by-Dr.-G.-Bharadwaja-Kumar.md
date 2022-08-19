@@ -38,3 +38,5 @@ https://towardsdatascience.com/common-loss-functions-in-machine-learning-46af0ff
 https://gombru.github.io/2018/05/23/cross_entropy_loss/
 
 https://machinelearningmastery.com/how-to-choose-loss-functions-when-training-deep-learning-neural-networks/
+
+https://www.baeldung.com/cs/batch-normalization-cnn
