@@ -55,3 +55,5 @@ https://towardsdatascience.com/tutorial-on-lstm-a-computational-perspective-f341
 https://www.datacamp.com/tutorial/tutorial-for-recurrent-neural-network
 
 https://medium.com/nerd-for-tech/what-is-lstm-peephole-lstm-and-gru-77470d84954b
+
+https://www.simplilearn.com/tutorials/deep-learning-tutorial/rnn
