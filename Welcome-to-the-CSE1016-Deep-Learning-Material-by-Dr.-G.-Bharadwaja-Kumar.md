@@ -40,3 +40,18 @@ https://gombru.github.io/2018/05/23/cross_entropy_loss/
 https://machinelearningmastery.com/how-to-choose-loss-functions-when-training-deep-learning-neural-networks/
 
 https://www.baeldung.com/cs/batch-normalization-cnn
+
+
+CNN links
+
+https://towardsdatascience.com/a-comprehensive-guide-to-convolutional-neural-networks-the-eli5-way-3bd2b1164a53
+
+
+LSTM & RNN links
+
+
+https://towardsdatascience.com/tutorial-on-lstm-a-computational-perspective-f3417442c2cd
+
+https://www.datacamp.com/tutorial/tutorial-for-recurrent-neural-network
+
+https://medium.com/nerd-for-tech/what-is-lstm-peephole-lstm-and-gru-77470d84954b
