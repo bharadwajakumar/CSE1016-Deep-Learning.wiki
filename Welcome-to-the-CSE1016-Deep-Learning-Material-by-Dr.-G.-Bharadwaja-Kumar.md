@@ -60,6 +60,8 @@ https://medium.com/nerd-for-tech/what-is-lstm-peephole-lstm-and-gru-77470d84954b
 
 https://www.simplilearn.com/tutorials/deep-learning-tutorial/rnn
 
+https://medium.com/@priyadarshi.cse/calculating-number-of-parameters-in-a-lstm-unit-layer-7e491978e1e4
+
 Object Detection
 
 https://towardsdatascience.com/r-cnn-fast-r-cnn-faster-r-cnn-yolo-object-detection-algorithms-36d53571365e
