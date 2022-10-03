@@ -46,6 +46,8 @@ CNN links
 
 https://towardsdatascience.com/a-comprehensive-guide-to-convolutional-neural-networks-the-eli5-way-3bd2b1164a53
 
+https://learnopencv.com/number-of-parameters-and-tensor-sizes-in-convolutional-neural-network/
+
 
 LSTM & RNN links
 
@@ -57,3 +59,22 @@ https://www.datacamp.com/tutorial/tutorial-for-recurrent-neural-network
 https://medium.com/nerd-for-tech/what-is-lstm-peephole-lstm-and-gru-77470d84954b
 
 https://www.simplilearn.com/tutorials/deep-learning-tutorial/rnn
+
+Object Detection
+
+https://towardsdatascience.com/r-cnn-fast-r-cnn-faster-r-cnn-yolo-object-detection-algorithms-36d53571365e
+
+https://analyticsindiamag.com/r-cnn-vs-fast-r-cnn-vs-faster-r-cnn-a-comparative-guide/
+
+MobileNet
+
+https://medium.com/dataseries/the-evolution-of-googles-mobilenet-architectures-to-improve-computer-vision-models-ffb483ffcc0a
+
+https://towardsdatascience.com/a-basic-introduction-to-separable-convolutions-b99ec3102728
+
+Yolo
+
+https://pyimagesearch.com/2022/04/04/introduction-to-the-yolo-family/
+
+https://amrokamal-47691.medium.com/yolo-yolov2-and-yolov3-all-you-want-to-know-7e3e92dc4899
+
