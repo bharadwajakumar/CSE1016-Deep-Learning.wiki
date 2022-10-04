@@ -41,6 +41,12 @@ https://machinelearningmastery.com/how-to-choose-loss-functions-when-training-de
 
 https://www.baeldung.com/cs/batch-normalization-cnn
 
+Different types of Learning
+
+https://hub.packtpub.com/5-types-of-deep-transfer-learning/
+
+https://www.geeksforgeeks.org/introduction-to-multi-task-learningmtl-for-deep-learning/
+
 
 CNN links
 
