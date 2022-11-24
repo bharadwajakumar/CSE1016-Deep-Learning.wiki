@@ -86,3 +86,15 @@ https://pyimagesearch.com/2022/04/04/introduction-to-the-yolo-family/
 
 https://amrokamal-47691.medium.com/yolo-yolov2-and-yolov3-all-you-want-to-know-7e3e92dc4899
 
+
+
+https://developers.google.com/machine-learning/gan
+
+https://www.v7labs.com/blog/autoencoders-guide
+
+https://jaan.io/what-is-variational-autoencoder-vae-tutorial/
+
+[W2D5_GenerativeModelsTutorial1.pdf](https://github.com/bharadwajakumar/CSE1016-Deep-Learning/files/10082941/W2D5_GenerativeModelsTutorial1.pdf)
+
+https://towardsdatascience.com/generative-adversarial-network-gan-for-dummies-a-step-by-step-tutorial-fdefff170391
+
